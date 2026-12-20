@@ -1,8 +1,13 @@
 {
-  "estado": "operacional",
-  "desde": "2026-10-21T18:00:00Z",
-  "verificado": "2026-12-20T01:58:31Z",
+  "estado": "em_baixo",
+  "desde": "2026-12-20T07:49:58Z",
+  "verificado": "2026-12-20T07:49:58Z",
   "incidentes": [
+    {
+      "inicio": "2026-12-20T07:49:58Z",
+      "fim": null,
+      "texto": "A app não está a responder. Estamos a resolver; os dados estão seguros."
+    },
     {
       "inicio": "2026-10-21T07:24:00Z",
       "fim": "2026-10-21T18:00:00Z",
